@@ -322,3 +322,10 @@ section.soft { background: var(--bg-soft); }
 /* bright teal buttons in dark mode take dark text, as DaftarFlow's own buttons do */
 :root[data-theme="dark"] .btn:not(.ghost), :root[data-theme="dark"] .nav .btn, :root[data-theme="dark"] .nav .btn:hover { color: #052725; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme]) .btn:not(.ghost), :root:not([data-theme]) .nav .btn { color: #052725; } }
+
+/* the calculation shown by name only, never its formula */
+.formula.engine { display: flex; align-items: center; justify-content: center; gap: 10px; font-family: "Inter", system-ui, sans-serif; font-weight: 700; letter-spacing: .01em;
+  background: linear-gradient(110deg, #0b1f3a 0%, #0f4c4a 50%, #0b1f3a 100%); background-size: 200% 100%; animation: engine 5s linear infinite; }
+.formula.engine .spark { color: #fcd34d; animation: spin 6s linear infinite; display: inline-block; }
+@keyframes engine { to { background-position: -200% 0; } }
+@keyframes spin { to { transform: rotate(360deg); } }

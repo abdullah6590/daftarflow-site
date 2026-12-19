@@ -106,7 +106,7 @@
       <p>General accounting software does not know a ream from a sheet. DaftarFlow does.</p>
       <ul class="ticks">
         <li>Sell in packets and loose sheets ("3+50 sh"); stock is kept to the sheet.</li>
-        <li>Weight calculated from size and grammage, with 100- and 500-sheet packets.</li>
+        <li>Weight in Kg worked out automatically with DaftarFlow's own paper-trade calculation.</li>
         <li>Supplier ledger shows the rate per Kg for every purchase.</li>
         <li>Sale-price help from your cost, with a warning before selling below it.</li>
       </ul>
@@ -115,10 +115,15 @@
       <div class="stat-row">
         <div class="stat"><div class="l">Size</div><div class="v">23×36</div></div>
         <div class="stat"><div class="l">Gm</div><div class="v">300</div></div>
-        <div class="stat"><div class="l">Sheets / packet</div><div class="v">100</div></div>
+        <div class="stat"><div class="l">Packets</div><div class="v">3+50 sh</div></div>
       </div>
-      <div class="formula">Kg = X × Y × Gm ÷ D</div>
-      <div class="chips"><span class="chip">D 15500 → 100 sheets</span><span class="chip">D 3100 → 500 sheets</span><span class="chip">Rate per Kg</span><span class="chip">Godown stock</span></div>
+      <div class="formula engine"><span class="spark">✦</span> DaftarFlow's own paper calculation</div>
+      <div class="stat-row" style="margin-top:12px">
+        <div class="stat"><div class="l">Sheets</div><div class="v">350</div></div>
+        <div class="stat"><div class="l">Weight</div><div class="v">Kg ✓</div></div>
+        <div class="stat"><div class="l">Value</div><div class="v">Rs ✓</div></div>
+      </div>
+      <div class="chips"><span class="chip">Packets &amp; loose sheets</span><span class="chip">Kg worked out for you</span><span class="chip">Rate per Kg</span><span class="chip">Godown stock</span></div>
     </div>
   </div>
 
