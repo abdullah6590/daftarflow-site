@@ -14,17 +14,23 @@
   --shadow: 0 10px 30px rgba(15, 27, 45, 0.08), 0 2px 6px rgba(15, 27, 45, 0.05);
   --shadow-lg: 0 30px 60px rgba(11, 31, 58, 0.25);
 }
+/* Dark, as in DaftarFlow (styles/tokens.css): chosen with the button, else the device's. */
+:root[data-theme="dark"] {
+  --ink: #e6ebf0;
+  --ink-2: #c5ced8;
+  --muted: #9aa6b3;
+  --line: #2a323c;
+  --bg: #14181d;
+  --bg-soft: #1a1f25;
+  --brand: #2cc4be;
+  --brand-2: #22a8a3;
+  --brand-soft: #173a3a;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+:root[data-theme="light"] { color-scheme: light; }
 @media (prefers-color-scheme: dark) {
-  :root {
-    --ink: #e8eef7;
-    --ink-2: #c3cede;
-    --muted: #94a3b8;
-    --line: #1f2d44;
-    --bg: #0b1424;
-    --bg-soft: #0f1b2f;
-    --brand-soft: #123a3a;
-    --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-  }
+  :root:not([data-theme]) { --ink: #e6ebf0; --ink-2: #c5ced8; --muted: #9aa6b3; --line: #2a323c; --bg: #14181d; --bg-soft: #1a1f25; --brand: #2cc4be; --brand-2: #22a8a3; --brand-soft: #173a3a; }
 }
 
 * { box-sizing: border-box; }
@@ -148,7 +154,7 @@ section.soft { background: var(--bg-soft); }
 .formula { margin-top: 14px; font: 600 15px/1.5 ui-monospace, "Cascadia Code", monospace; background: var(--navy); color: #a7f3d0; padding: 14px 16px; border-radius: 10px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .chip { font-size: 13px; padding: 5px 11px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-2); font-weight: 600; }
-@media (prefers-color-scheme: dark) { .chip { color: #5eead4; } }
+:root[data-theme="dark"] .chip { color: #5eead4; }
 
 /* steps */
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; counter-reset: s; }
@@ -296,3 +302,23 @@ section.soft { background: var(--bg-soft); }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* ===================== theme switch ===================== */
+.theme-toggle {
+  display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0; cursor: pointer;
+  border-radius: 10px; border: 1px solid var(--line); background: var(--bg-soft); color: var(--ink);
+  transition: transform .2s ease, border-color .2s ease, background .2s ease;
+}
+.theme-toggle:hover { transform: translateY(-1px) rotate(-8deg); border-color: var(--brand); color: var(--brand); }
+.theme-toggle:focus-visible { outline: 3px solid #5eead4; outline-offset: 3px; }
+.theme-toggle svg { width: 19px; height: 19px; grid-area: 1 / 1; transition: transform .45s cubic-bezier(.3, 1.4, .5, 1), opacity .3s ease; }
+.theme-toggle .i-sun, .theme-toggle[data-show="sun"] .i-moon { opacity: 0; transform: rotate(-90deg) scale(.4); }
+.theme-toggle[data-show="sun"] .i-sun { opacity: 1; transform: none; }
+/* a smooth cross-fade only while switching (not on every page load) */
+.theme-anim, .theme-anim *, .theme-anim *::before, .theme-anim *::after { transition: background-color .4s ease, color .4s ease, border-color .4s ease, box-shadow .4s ease !important; }
+:root[data-theme="dark"] .site-header.scrolled { box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45); }
+:root[data-theme="dark"] .card:hover, :root[data-theme="dark"] .panel:hover { box-shadow: 0 24px 50px rgba(0, 0, 0, 0.5); }
+:root[data-theme="dark"] .window { box-shadow: 0 30px 60px rgba(0, 0, 0, 0.55); }
+/* bright teal buttons in dark mode take dark text, as DaftarFlow's own buttons do */
+:root[data-theme="dark"] .btn:not(.ghost), :root[data-theme="dark"] .nav .btn, :root[data-theme="dark"] .nav .btn:hover { color: #052725; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) .btn:not(.ghost), :root:not([data-theme]) .nav .btn { color: #052725; } }
