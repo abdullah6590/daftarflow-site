@@ -11,6 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script src="theme.js"></script>
+<script src="lang.js"></script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d9488'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -18,15 +19,16 @@
 <header class="site-header"><div class="wrap">
   <a class="brand" href="/"><span class="mark">D</span><span>Daftar<b>Flow</b></span></a>
   <nav class="nav">
-    <a href="#features">Features</a>
-    <a href="#paper">For paper traders</a>
-    <a href="#safety">Your data</a>
-    <a href="#faq">FAQ</a>
+    <a href="#features" data-i18n="nav.features">Features</a>
+    <a href="#paper" data-i18n="nav.paper">For paper traders</a>
+    <a href="#safety" data-i18n="nav.safety">Your data</a>
+    <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    <button type="button" class="lang-toggle" lang="ur" aria-label="اردو میں پڑھیں" title="اردو میں پڑھیں">اردو</button>
     <button type="button" class="theme-toggle" aria-label="Switch theme" title="Switch theme">
       <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
     </button>
-    <a class="btn small" href="https://wa.me/923359020201?text=Assalam%20o%20Alaikum%2C%20I%20would%20like%20a%20demo%20of%20DaftarFlow%20for%20my%20shop." target="_blank" rel="noopener">Book a demo</a>
+    <a class="btn small" href="https://wa.me/923359020201?text=Assalam%20o%20Alaikum%2C%20I%20would%20like%20a%20demo%20of%20DaftarFlow%20for%20my%20shop." target="_blank" rel="noopener" data-i18n="nav.demo">Book a demo</a>
   </nav>
 </div></header>
 
@@ -34,23 +36,23 @@
 <!-- ================= hero ================= -->
 <section class="hero"><div class="wrap">
   <div>
-    <span class="eyebrow">Made for paper &amp; board wholesalers</span>
-    <h1>Is your shop in <span>profit or loss?</span> Know it every day.</h1>
-    <p class="lead">Most shops only find out at year end. DaftarFlow runs all your shop's work in one place, shows where money is made and lost, and keeps your data safe and in your control.</p>
+    <span class="eyebrow"><span class="rot" aria-live="polite">Made for paper &amp; board traders</span></span>
+    <h1 data-i18n="hero.h1">Is your shop in <span>profit or loss?</span> Know it every day.</h1>
+    <p class="lead" data-i18n="hero.lead">Most shops only find out at year end. DaftarFlow runs all your shop's work in one place, shows where money is made and lost, and keeps your data safe and in your control.</p>
     <div class="ctas">
-      <a class="btn" href="https://wa.me/923359020201?text=Assalam%20o%20Alaikum%2C%20I%20would%20like%20a%20demo%20of%20DaftarFlow%20for%20my%20shop." target="_blank" rel="noopener">Book a free demo
+      <a class="btn" href="https://wa.me/923359020201?text=Assalam%20o%20Alaikum%2C%20I%20would%20like%20a%20demo%20of%20DaftarFlow%20for%20my%20shop." target="_blank" rel="noopener"><span data-i18n="hero.demo">Book a free demo</span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn ghost" href="#features">See what it does</a>
+      <a class="btn ghost" href="#features" data-i18n="hero.see">See what it does</a>
     </div>
     <ul class="pillars">
-      <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><div><b>See profit or loss</b><span>Daily profit, Profit &amp; Loss and a business health check.</span></div></li>
-      <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></i><div><b>Your data, your control</b><span>On your own computer, works offline, encrypted backups.</span></div></li>
-      <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></i><div><b>All your work in one place</b><span>Invoices, stock, ledgers and payments together.</span></div></li>
-      <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></i><div><b>Set up your way</b><span>Customised to how your shop works.</span></div></li>
+      <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><div><b data-i18n="pil1.b">See profit or loss</b><span data-i18n="pil1.s">Daily profit, Profit &amp; Loss and a business health check.</span></div></li>
+      <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></i><div><b data-i18n="pil2.b">Your data, your control</b><span data-i18n="pil2.s">On your own computer, works offline, encrypted backups.</span></div></li>
+      <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></i><div><b data-i18n="pil3.b">All your work in one place</b><span data-i18n="pil3.s">Invoices, stock, ledgers and payments together.</span></div></li>
+      <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></i><div><b data-i18n="pil4.b">Set up your way</b><span data-i18n="pil4.s">Customised to how your shop works.</span></div></li>
     </ul>
   </div>
 
-  <div class="mock" aria-hidden="true">
+  <div class="mock" aria-hidden="true" dir="ltr">
     <div class="window">
       <div class="bar"><i></i><i></i><i></i>&nbsp; Customer Invoice <span class="tag">SALES</span></div>
       <div class="body">
@@ -78,34 +80,34 @@
 <!-- ================= problems ================= -->
 <section id="problems" class="soft"><div class="wrap">
   <div class="section-head reveal">
-    <div class="kicker">Sound familiar?</div>
-    <h2>The problems every paper shop owner knows</h2>
-    <p>These are the things that cost a shop money and sleep. Here is what DaftarFlow does about each one.</p>
+    <div class="kicker" data-i18n="prob.kicker">Sound familiar?</div>
+    <h2 data-i18n="prob.h2">The problems every paper shop owner knows</h2>
+    <p data-i18n="prob.p">These are the things that cost a shop money and sleep. Here is what DaftarFlow does about each one.</p>
   </div>
   <div class="grid3 pains">
     <div class="pain reveal">
-      <p class="said">I work all day, but at night I still don't know if I made a profit.</p>
-      <p class="fix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Profit and a Profit &amp; Loss statement whenever you want them, plus a business health check that points out problems early.</span></p>
+      <p class="said" data-i18n="said1">I work all day, but at night I still don't know if I made a profit.</p>
+      <p class="fix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="fix1">Profit and a Profit &amp; Loss statement whenever you want them, plus a business health check that points out problems early.</span></p>
     </div>
     <div class="pain reveal">
-      <p class="said">A customer says he already paid. I have no way to show he didn't.</p>
-      <p class="fix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Every payment is saved with its date, amount and how it was paid, linked to its bill. Send him his statement on WhatsApp in two clicks.</span></p>
+      <p class="said" data-i18n="said2">A customer says he already paid. I have no way to show he didn't.</p>
+      <p class="fix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="fix2">Every payment is saved with its date, amount and how it was paid, linked to its bill. Send him his statement on WhatsApp in two clicks.</span></p>
     </div>
     <div class="pain reveal">
-      <p class="said">My money is stuck in the market and I forget whom to call.</p>
-      <p class="fix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Follow-up reminders show who owes you, how much, and when you said you would call them next.</span></p>
+      <p class="said" data-i18n="said3">My money is stuck in the market and I forget whom to call.</p>
+      <p class="fix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="fix3">Follow-up reminders show who owes you, how much, and when you said you would call them next.</span></p>
     </div>
     <div class="pain reveal">
-      <p class="said">When I'm away from the counter, I can't see what my staff changed.</p>
-      <p class="fix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Everyone logs in with their own password and sees only what you allow. Every save, edit, print and cancelled bill is recorded.</span></p>
+      <p class="said" data-i18n="said4">When I'm away from the counter, I can't see what my staff changed.</p>
+      <p class="fix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="fix4">Everyone logs in with their own password and sees only what you allow. Every save, edit, print and cancelled bill is recorded.</span></p>
     </div>
     <div class="pain reveal">
-      <p class="said">I find out a paper is finished only when a customer asks for it.</p>
-      <p class="fix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Stock in packets and sheets for every godown, with an alert before an item runs out.</span></p>
+      <p class="said" data-i18n="said5">I find out a paper is finished only when a customer asks for it.</p>
+      <p class="fix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="fix5">Stock in packets and sheets for every godown, with an alert before an item runs out.</span></p>
     </div>
     <div class="pain reveal">
-      <p class="said">If this computer breaks, years of records go with it.</p>
-      <p class="fix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Checked, encrypted backups every day, copied to your own Google Drive and ready to restore on a new computer.</span></p>
+      <p class="said" data-i18n="said6">If this computer breaks, years of records go with it.</p>
+      <p class="fix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="fix6">Checked, encrypted backups every day, copied to your own Google Drive and ready to restore on a new computer.</span></p>
     </div>
   </div>
 </div></section>
@@ -113,23 +115,23 @@
 <!-- ================= features ================= -->
 <section id="features"><div class="wrap">
   <div class="section-head reveal">
-    <div class="kicker">Everything in one place</div>
-    <h2>From the counter to the balance sheet</h2>
-    <p>DaftarFlow follows the way a paper shop already works, so your staff are at home in it from the first day.</p>
+    <div class="kicker" data-i18n="feat.kicker">Everything in one place</div>
+    <h2 data-i18n="feat.h2">From the counter to the balance sheet</h2>
+    <p data-i18n="feat.p">DaftarFlow follows the way a paper shop already works, so your staff are at home in it from the first day.</p>
   </div>
   <div class="grid3">
     <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div>
-      <h3>Invoices &amp; cash sales</h3><p>Customer and supplier invoices and cash sales, with the customer's previous balance, payments and what is still owed.</p></div>
+      <h3 data-i18n="f1.h">Invoices &amp; cash sales</h3><p data-i18n="f1.p">Customer and supplier invoices and cash sales, with the customer's previous balance, payments and what is still owed.</p></div>
     <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div>
-      <h3>Part payments &amp; installments</h3><p>Take money in cash, bank, Easypaisa or JazzCash, all on one bill. Collect the rest later; every payment stays linked to its invoice.</p></div>
+      <h3 data-i18n="f2.h">Part payments &amp; installments</h3><p data-i18n="f2.p">Take money in cash, bank, Easypaisa or JazzCash, all on one bill. Collect the rest later; every payment stays linked to its invoice.</p></div>
     <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></div>
-      <h3>Stock by godown</h3><p>Stock in packets and loose sheets for every godown, with transfers, adjustments and alerts before you run out.</p></div>
+      <h3 data-i18n="f3.h">Stock by godown</h3><p data-i18n="f3.p">Stock in packets and loose sheets for every godown, with transfers, adjustments and alerts before you run out.</p></div>
     <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg></div>
-      <h3>Ledgers &amp; reports</h3><p>Customer and supplier ledgers, day books, Trial Balance, Balance Sheet and profit statements, to the rupee.</p></div>
+      <h3 data-i18n="f4.h">Ledgers &amp; reports</h3><p data-i18n="f4.p">Customer and supplier ledgers, day books, Trial Balance, Balance Sheet and profit statements, to the rupee.</p></div>
     <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><rect x="2" y="9" width="20" height="9" rx="2"/><path d="M6 14h12v8H6z"/></svg></div>
-      <h3>Print anything</h3><p>A4 invoices, 60 mm and 80 mm thermal receipts, loading slips for the godown, and PDF or Excel files of every report.</p></div>
+      <h3 data-i18n="f5.h">Print anything</h3><p data-i18n="f5.p">A4 invoices, 60 mm and 80 mm thermal receipts, loading slips for the godown, and PDF or Excel files of every report.</p></div>
     <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l2.2-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></div>
-      <h3>Share on WhatsApp</h3><p>Send an invoice or a customer's statement as a PDF on WhatsApp in two clicks, with your own message.</p></div>
+      <h3 data-i18n="f6.h">Share on WhatsApp</h3><p data-i18n="f6.p">Send an invoice or a customer's statement as a PDF on WhatsApp in two clicks, with your own message.</p></div>
   </div>
 </div></section>
 
@@ -137,17 +139,17 @@
 <section id="paper" class="soft"><div class="wrap">
   <div class="split reveal">
     <div class="text">
-      <div class="section-head" style="text-align:left;margin:0"><div class="kicker">Built for the paper trade</div></div>
-      <h3>Packets, sheets and Kg, worked out for you</h3>
-      <p>General accounting software does not know a ream from a sheet. DaftarFlow does.</p>
+      <div class="section-head" style="text-align:start;margin:0"><div class="kicker" data-i18n="paper.kicker">Built for the paper trade</div></div>
+      <h3 data-i18n="paper.h3">Packets, sheets and Kg, worked out for you</h3>
+      <p data-i18n="paper.p">General accounting software does not know a ream from a sheet. DaftarFlow does.</p>
       <ul class="ticks">
-        <li>Sell in packets and loose sheets ("3+50 sh"); stock is kept to the sheet.</li>
-        <li>Weight in Kg worked out automatically with DaftarFlow's own paper-trade calculation.</li>
-        <li>Supplier ledger shows the rate per Kg for every purchase.</li>
-        <li>Sale-price help from your cost, with a warning before selling below it.</li>
+        <li data-i18n="paper.t1">Sell in packets and loose sheets ("3+50 sh"); stock is kept to the sheet.</li>
+        <li data-i18n="paper.t2">Weight in Kg worked out automatically with DaftarFlow's own paper-trade calculation.</li>
+        <li data-i18n="paper.t3">Supplier ledger shows the rate per Kg for every purchase.</li>
+        <li data-i18n="paper.t4">Sale-price help from your cost, with a warning before selling below it.</li>
       </ul>
     </div>
-    <div class="panel" aria-hidden="true">
+    <div class="panel" aria-hidden="true" dir="ltr">
       <div class="stat-row">
         <div class="stat"><div class="l">Size</div><div class="v">23×36</div></div>
         <div class="stat"><div class="l">Gm</div><div class="v">300</div></div>
@@ -164,7 +166,7 @@
   </div>
 
   <div class="split rev reveal">
-    <div class="panel" aria-hidden="true">
+    <div class="panel" aria-hidden="true" dir="ltr">
       <div class="window" style="transform:none;box-shadow:none;border:1px solid var(--line)">
         <div class="bar"><i></i><i></i><i></i>&nbsp; Payment history</div>
         <div class="body">
@@ -177,13 +179,13 @@
       </div>
     </div>
     <div class="text">
-      <div class="section-head" style="text-align:left;margin:0"><div class="kicker">Credit, under control</div></div>
-      <h3>Know exactly who owes what</h3>
-      <p>Every rupee received is tied to the invoice it pays, with the date it was paid and the moment it was recorded.</p>
+      <div class="section-head" style="text-align:start;margin:0"><div class="kicker" data-i18n="credit.kicker">Credit, under control</div></div>
+      <h3 data-i18n="credit.h3">Know exactly who owes what</h3>
+      <p data-i18n="credit.p">Every rupee received is tied to the invoice it pays, with the date it was paid and the moment it was recorded.</p>
       <ul class="ticks">
-        <li>Previous balance and total outstanding printed on every receipt.</li>
-        <li>Unpaid invoices and payment follow-up reminders in one list.</li>
-        <li>Several windows open at once: look up an old bill without closing the new one.</li>
+        <li data-i18n="credit.t1">Previous balance and total outstanding printed on every receipt.</li>
+        <li data-i18n="credit.t2">Unpaid invoices and payment follow-up reminders in one list.</li>
+        <li data-i18n="credit.t3">Several windows open at once: look up an old bill without closing the new one.</li>
       </ul>
     </div>
   </div>
@@ -192,59 +194,60 @@
 <!-- ================= safety ================= -->
 <section id="safety" class="secure"><div class="wrap">
   <div class="section-head reveal">
-    <div class="kicker" style="color:#5eead4">Your data is yours</div>
-    <h2>Safe on your computer, safe in the cloud</h2>
-    <p>Your business records never leave your shop unless you choose, and then only encrypted.</p>
+    <div class="kicker" style="color:#5eead4" data-i18n="safe.kicker">Your data is yours</div>
+    <h2 data-i18n="safe.h2">Safe on your computer, safe in the cloud</h2>
+    <p data-i18n="safe.p">Your business records never leave your shop unless you choose, and then only encrypted.</p>
   </div>
   <div class="grid3">
     <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
-      <h3>Runs on your computer</h3><p>No monthly server, no internet needed to sell, print or report. Your records are in your shop.</p></div>
+      <h3 data-i18n="s1.h">Runs on your computer</h3><p data-i18n="s1.p">No monthly server, no internet needed to sell, print or report. Your records are in your shop.</p></div>
     <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
-      <h3>Checked, encrypted backups</h3><p>Daily automatic backups, each one verified. Encrypt them with your own password; nobody else can open them.</p></div>
+      <h3 data-i18n="s2.h">Checked, encrypted backups</h3><p data-i18n="s2.p">Daily automatic backups, each one verified. Encrypt them with your own password; nobody else can open them.</p></div>
     <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12a4 4 0 0 0 1 7.9z"/></svg></div>
-      <h3>Copy to your Google Drive</h3><p>Connect your own Google account once. Every encrypted backup is copied and checked there, ready to restore on a new computer.</p></div>
+      <h3 data-i18n="s3.h">Copy to your Google Drive</h3><p data-i18n="s3.p">Connect your own Google account once. Every encrypted backup is copied and checked there, ready to restore on a new computer.</p></div>
   </div>
 </div></section>
 
 <!-- ================= how it starts ================= -->
 <section><div class="wrap">
   <div class="section-head reveal">
-    <div class="kicker">Getting started</div>
-    <h2>Up and running in an afternoon</h2>
-    <p>We install it with you and bring your old records across.</p>
+    <div class="kicker" data-i18n="start.kicker">Getting started</div>
+    <h2 data-i18n="start.h2">Up and running in an afternoon</h2>
+    <p data-i18n="start.p">We install it with you and bring your old records across.</p>
   </div>
   <div class="steps">
-    <div class="step reveal"><h4>Install</h4><p>One installer for Windows 10 or 11. No server, no SQL Server.</p></div>
-    <div class="step reveal"><h4>Bring your data</h4><p>Your customers, suppliers, products and balances are moved from your old program.</p></div>
-    <div class="step reveal"><h4>Set up the counter</h4><p>Your shop details and logo, your thermal printer and backups.</p></div>
-    <div class="step reveal"><h4>Start selling</h4><p>Your staff work as before, only faster, with every rupee accounted for.</p></div>
+    <div class="step reveal"><h4 data-i18n="st1.h">Install</h4><p data-i18n="st1.p">One installer for Windows 10 or 11. No server, no SQL Server.</p></div>
+    <div class="step reveal"><h4 data-i18n="st2.h">Bring your data</h4><p data-i18n="st2.p">Your customers, suppliers, products and balances are moved from your old program.</p></div>
+    <div class="step reveal"><h4 data-i18n="st3.h">Set up the counter</h4><p data-i18n="st3.p">Your shop details and logo, your thermal printer and backups.</p></div>
+    <div class="step reveal"><h4 data-i18n="st4.h">Start selling</h4><p data-i18n="st4.p">Your staff work as before, only faster, with every rupee accounted for.</p></div>
   </div>
 </div></section>
 
 <!-- ================= faq ================= -->
 <section id="faq" class="soft"><div class="wrap">
-  <div class="section-head reveal"><div class="kicker">Questions</div><h2>Frequently asked</h2></div>
+  <div class="section-head reveal"><div class="kicker" data-i18n="faq.kicker">Questions</div><h2 data-i18n="faq.h2">Frequently asked</h2></div>
   <div class="faq">
-    <details class="reveal"><summary>Does DaftarFlow need the internet?</summary><p>No. Selling, printing, stock and reports all work offline. The internet is only used if you choose to copy backups to Google Drive or send a document on WhatsApp.</p></details>
-    <details class="reveal"><summary>Where is my data kept?</summary><p>On your own computer. We do not run servers that receive your records. If you connect Google Drive, encrypted backup copies go to your own Google account, not to us.</p></details>
-    <details class="reveal"><summary>Which printers work?</summary><p>Any printer with a Windows driver: A4 printers, and 60 mm or 80 mm thermal (POS) printers over USB, network or Bluetooth.</p></details>
-    <details class="reveal"><summary>Can DaftarFlow see my other Google Drive files?</summary><p>No. It uses Google's limited permission that only lets it see the backup files it creates itself. Read the <a href="/privacy.html">privacy policy</a>.</p></details>
-    <details class="reveal"><summary>Can several people use it?</summary><p>Yes. Each person has their own login and role (administrator, manager, operator), and important actions are recorded in an audit log.</p></details>
-    <details class="reveal"><summary>How is it licensed?</summary><p>Monthly, yearly or lifetime licences, activated with a code. If a licence ends, you can still view and print your records.</p></details>
+    <details class="reveal"><summary data-i18n="q1">Does DaftarFlow need the internet?</summary><p data-i18n="a1">No. Selling, printing, stock and reports all work offline. The internet is only used if you choose to copy backups to Google Drive or send a document on WhatsApp.</p></details>
+    <details class="reveal"><summary data-i18n="q2">Where is my data kept?</summary><p data-i18n="a2">On your own computer. We do not run servers that receive your records. If you connect Google Drive, encrypted backup copies go to your own Google account, not to us.</p></details>
+    <details class="reveal"><summary data-i18n="q3">Which printers work?</summary><p data-i18n="a3">Any printer with a Windows driver: A4 printers, and 60 mm or 80 mm thermal (POS) printers over USB, network or Bluetooth.</p></details>
+    <details class="reveal"><summary data-i18n="q4">Can DaftarFlow see my other Google Drive files?</summary><p data-i18n="a4">No. It uses Google's limited permission that only lets it see the backup files it creates itself. Read the <a href="/privacy.html">privacy policy</a>.</p></details>
+    <details class="reveal"><summary data-i18n="q5">Can several people use it?</summary><p data-i18n="a5">Yes. Each person has their own login and role (administrator, manager, operator), and important actions are recorded in an audit log.</p></details>
+    <details class="reveal"><summary data-i18n="q6">How is it licensed?</summary><p data-i18n="a6">Monthly, yearly or lifetime licences, activated with a code. If a licence ends, you can still view and print your records.</p></details>
+    <details class="reveal"><summary data-i18n="q7">Can I type in Urdu?</summary><p data-i18n="a7">Yes. Remarks on customer invoices and cash sales can be typed in Urdu. The program's screens are in English.</p></details>
   </div>
 </div></section>
 
 <!-- ================= cta ================= -->
 <section><div class="wrap">
   <div class="cta reveal">
-    <h2>Run your shop on clear numbers</h2>
-    <p>Book a free demo. We'll show you, with your own shop's work, how DaftarFlow keeps track of profit, payments, stock and backups.</p>
-    <a class="btn" href="https://wa.me/923359020201?text=Assalam%20o%20Alaikum%2C%20I%20would%20like%20a%20demo%20of%20DaftarFlow%20for%20my%20shop." target="_blank" rel="noopener">Book a free demo on WhatsApp</a>
+    <h2 data-i18n="cta.h2">Run your shop on clear numbers</h2>
+    <p data-i18n="cta.p">Book a free demo. We'll show you, with your own shop's work, how DaftarFlow keeps track of profit, payments, stock and backups.</p>
+    <a class="btn" href="https://wa.me/923359020201?text=Assalam%20o%20Alaikum%2C%20I%20would%20like%20a%20demo%20of%20DaftarFlow%20for%20my%20shop." target="_blank" rel="noopener" data-i18n="cta.btn">Book a free demo on WhatsApp</a>
   </div>
 </div></section>
 </main>
 
-<div class="fab" aria-label="Contact us">
+<div class="fab" aria-label="Contact us" dir="ltr">
   <a class="fab-btn fab-wa" href="https://wa.me/923359020201?text=Assalam%20o%20Alaikum%2C%20I%20would%20like%20to%20know%20more%20about%20DaftarFlow." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-tip="Chat on WhatsApp">
     <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8C29 8.7 23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.4 10.4 0 0 1-1.7-5.6C5.1 9.9 10 5.2 16 5.2s10.9 4.7 10.9 10.6S22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.8 1.1 3.4.9 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
   </a>
@@ -254,7 +257,7 @@
 </div>
 <footer class="site-footer"><div class="wrap">
   <a class="brand" href="/"><span class="mark">D</span><span>Daftar<b>Flow</b></span></a>
-  <nav><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms of use</a><a href="mailto:support@daftarflow.online">support@daftarflow.online</a></nav>
+  <nav><a href="/privacy.html" data-i18n="foot.privacy">Privacy policy</a><a href="/terms.html" data-i18n="foot.terms">Terms of use</a><a href="mailto:support@daftarflow.online">support@daftarflow.online</a></nav>
   <span>© 2026 DaftarFlow</span>
 </div></footer>
 <script>

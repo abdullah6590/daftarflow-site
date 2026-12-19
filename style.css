@@ -144,8 +144,8 @@ section.soft { background: var(--bg-soft); }
 .split h3 { font-size: 28px; letter-spacing: -0.02em; margin: 8px 0 12px; line-height: 1.2; }
 .split p { color: var(--muted); }
 .ticks { list-style: none; padding: 0; margin: 18px 0 0; }
-.ticks li { position: relative; padding-left: 30px; margin: 10px 0; color: var(--ink-2); }
-.ticks li::before { content: ""; position: absolute; left: 0; top: 5px; width: 18px; height: 18px; border-radius: 50%; background: var(--brand-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230d9488' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / 11px no-repeat; }
+.ticks li { position: relative; padding-inline-start: 30px; margin: 10px 0; color: var(--ink-2); }
+.ticks li::before { content: ""; position: absolute; inset-inline-start: 0; top: 5px; width: 18px; height: 18px; border-radius: 50%; background: var(--brand-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230d9488' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E") center / 11px no-repeat; }
 .panel { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px; }
 .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .stat { background: var(--bg-soft); border-radius: 10px; padding: 14px; }
@@ -389,10 +389,10 @@ section.soft { background: var(--bg-soft); }
 }
 .pain:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
 .pain .said {
-  position: relative; margin: 0; padding: 26px 24px 20px 58px; font-size: 18px; font-weight: 600; line-height: 1.4; color: var(--ink);
+  position: relative; margin: 0; padding-block: 26px 20px; padding-inline: 58px 24px; font-size: 18px; font-weight: 600; line-height: 1.4; color: var(--ink);
 }
 .pain .said::before {
-  content: "\201C"; position: absolute; left: 20px; top: 12px; font-size: 54px; line-height: 1; font-family: Georgia, serif; color: #e11d48; opacity: .75;
+  content: "\201C"; position: absolute; inset-inline-start: 20px; top: 12px; font-size: 54px; line-height: 1; font-family: Georgia, serif; color: #e11d48; opacity: .75;
 }
 .pain .fix {
   display: flex; gap: 10px; align-items: flex-start; margin: auto 0 0; padding: 16px 24px 20px;
@@ -402,3 +402,32 @@ section.soft { background: var(--bg-soft); }
 :root[data-theme="dark"] .pain .said::before { color: #fb7185; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme]) .pain .said::before { color: #fb7185; } }
 @media (prefers-reduced-motion: reduce) { .pain:hover { transform: none; } }
+
+/* ===================== language: English / Urdu ===================== */
+.lang-toggle {
+  height: 40px; padding: 0 12px; cursor: pointer; border-radius: 10px; border: 1px solid var(--line); background: var(--bg-soft); color: var(--ink);
+  font: 600 15px/1 "Noto Nastaliq Urdu", "Inter", system-ui, sans-serif; transition: transform .2s ease, border-color .2s ease, color .2s ease;
+}
+.lang-toggle[lang="en"] { font-family: "Inter", system-ui, sans-serif; font-size: 14px; }
+.lang-toggle:hover { transform: translateY(-1px); border-color: var(--brand); color: var(--brand); }
+.lang-toggle:focus-visible { outline: 3px solid #5eead4; outline-offset: 3px; }
+.nav .lang-toggle + .theme-toggle { margin-inline-start: -14px; }
+
+/* the turning line above the headline */
+.eyebrow .rot { display: inline-block; transition: opacity .3s ease, transform .3s ease; }
+.eyebrow .rot.out { opacity: 0; transform: translateY(-8px); }
+@media (prefers-reduced-motion: reduce) { .eyebrow .rot { transition: none; } }
+
+/* Urdu: Nastaliq script, right to left, more room between lines, no letter spacing (it breaks joined letters) */
+html[lang="ur"] body { font-family: "Noto Nastaliq Urdu", "Inter", system-ui, sans-serif; }
+html[lang="ur"] body *:not(svg):not(svg *) { letter-spacing: 0 !important; text-transform: none !important; }
+html[lang="ur"] p, html[lang="ur"] li, html[lang="ur"] summary, html[lang="ur"] .pillars span { line-height: 2.1; }
+html[lang="ur"] h1 { line-height: 1.75; font-size: clamp(28px, 3.7vw, 42px); }
+html[lang="ur"] h2 { line-height: 1.8; }
+html[lang="ur"] h3, html[lang="ur"] h4, html[lang="ur"] .pillars b, html[lang="ur"] .pain .said { line-height: 1.9; }
+html[lang="ur"] .eyebrow { font-size: 14px; padding: 4px 14px; }
+html[lang="ur"] .btn { line-height: 1.9; }
+html[lang="ur"] .hero p.lead { font-size: 17px; }
+html[lang="ur"] .btn svg { transform: scaleX(-1); }
+html[lang="ur"] .mock, html[lang="ur"] .panel, html[lang="ur"] .brand, html[lang="ur"] .fab-btn::after { font-family: "Inter", system-ui, sans-serif; }
+html[lang="ur"] .receipt { font-family: "Courier New", monospace; }
